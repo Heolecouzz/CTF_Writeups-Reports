@@ -161,6 +161,8 @@ Type help for list of commands
 
 We do have a connection, and we could continue the attack by enumerating the shares for example. We sucessfully made a NTLM Realy attack !
 
+Here we used smb protocol, so it makes it an SMB Relay attack, but we could've also used LDAP or HTTP protocols.
+
 # Mitigations
 
 - Require SMB signing
